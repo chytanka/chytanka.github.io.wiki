@@ -1,5 +1,3 @@
-# Embedding Chytanka on Your Website
-
 This document explains how to embed a Chytanka iframe into your website.
 
 ## Introduction
